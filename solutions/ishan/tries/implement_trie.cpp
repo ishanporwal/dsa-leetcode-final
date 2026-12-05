@@ -20,7 +20,11 @@ class Trie {
 private:
     Node* root;
 public:
-    // init root node
+    /*
+    init root node
+
+    Time complexity: O(1)
+    */
     Trie() {
         root = new Node();
     }
